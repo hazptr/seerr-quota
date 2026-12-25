@@ -9,6 +9,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Nothing yet.
 
+## [0.2.1] — 2026-12-25
+
+### Security
+
+- Next.js 15.5.31, including the fix for the critical image-optimization
+  vulnerability (GHSA-2464-fhr4-w9xw).
+- nodemailer 10.6.8, sharp 0.35.6 and semver updated for published advisories.
+
+### Changed
+
+- Dependencies: better-sqlite3 13.2.0, drizzle-orm 0.45.4, postcss 8.5.35,
+  autoprefixer 10.7.1, vitest 5.1.2.
+
 ## [0.2.0] — 2026-10-07
 
 ### Security
